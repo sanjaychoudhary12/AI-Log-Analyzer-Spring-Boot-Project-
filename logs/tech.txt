@@ -1,0 +1,50 @@
+[2025-04-07 08:01:12] INFO  App started successfully on port 8080
+[2025-04-07 08:01:13] INFO  Database connection established
+[2025-04-07 08:01:15] INFO  Cache initialized with 256MB
+[2025-04-07 08:02:01] INFO  User login: user_id=1021, ip=192.168.1.10
+[2025-04-07 08:02:45] INFO  GET /api/products - 200 OK (45ms)
+[2025-04-07 08:03:10] INFO  User login: user_id=1034, ip=192.168.1.22
+[2025-04-07 08:03:55] WARN  High memory usage detected: 78% used
+[2025-04-07 08:04:20] INFO  POST /api/orders - 201 Created (120ms)
+[2025-04-07 08:04:33] ERROR Failed to send email to user_id=1021: SMTP timeout
+[2025-04-07 08:05:01] INFO  GET /api/users/1034 - 200 OK (30ms)
+[2025-04-07 08:05:44] WARN  Slow query detected: SELECT * FROM orders (2300ms)
+[2025-04-07 08:06:10] INFO  File uploaded: filename=report.pdf, size=2.3MB
+[2025-04-07 08:06:55] ERROR Database query failed: connection timeout after 5000ms
+[2025-04-07 08:07:03] INFO  Retrying database connection... attempt 1/3
+[2025-04-07 08:07:06] INFO  Retrying database connection... attempt 2/3
+[2025-04-07 08:07:09] INFO  Database reconnected successfully
+[2025-04-07 08:08:00] INFO  GET /api/dashboard - 200 OK (88ms)
+[2025-04-07 08:08:45] WARN  Unauthorized access attempt: ip=203.0.113.45, endpoint=/admin
+[2025-04-07 08:09:10] ERROR NullPointerException in OrderService.java at line 142
+[2025-04-07 08:09:11] INFO  Exception handled gracefully, fallback response sent
+[2025-04-07 08:10:00] INFO  Scheduled job started: DailyReportGenerator
+[2025-04-07 08:10:35] INFO  Scheduled job completed: DailyReportGenerator (35s)
+[2025-04-07 08:11:20] INFO  User logout: user_id=1021
+[2025-04-07 08:11:55] WARN  Disk usage above 85%: /var/logs partition
+[2025-04-07 08:12:10] INFO  POST /api/login - 200 OK (55ms)
+[2025-04-07 08:12:45] INFO  GET /api/reports/monthly - 200 OK (310ms)
+[2025-04-07 08:13:30] ERROR Payment gateway timeout: order_id=8821, retrying...
+[2025-04-07 08:13:35] INFO  Payment gateway retry successful: order_id=8821
+[2025-04-07 08:14:00] INFO  User login: user_id=1098, ip=10.0.0.5
+[2025-04-07 08:14:50] WARN  Rate limit reached: ip=198.51.100.22, endpoint=/api/search
+[2025-04-07 08:15:05] INFO  DELETE /api/sessions/4421 - 204 No Content (18ms)
+[2025-04-07 08:15:40] ERROR Config file missing: /etc/app/settings.conf
+[2025-04-07 08:15:41] WARN  Using default configuration as fallback
+[2025-04-07 08:16:00] INFO  GET /api/health - 200 OK (5ms)
+[2025-04-07 08:16:45] INFO  PUT /api/users/1098 - 200 OK (75ms)
+[2025-04-07 08:17:10] ERROR Out of memory error in ImageProcessor module
+[2025-04-07 08:17:11] INFO  ImageProcessor module restarted
+[2025-04-07 08:18:00] INFO  SSL certificate renewed successfully, expires 2026-04-07
+[2025-04-07 08:18:30] WARN  Deprecated API endpoint called: /api/v1/legacy by ip=172.16.0.8
+[2025-04-07 08:19:05] INFO  New user registered: user_id=1102, email=test@example.com
+[2025-04-07 08:19:50] INFO  GET /api/notifications - 200 OK (22ms)
+[2025-04-07 08:20:15] ERROR Failed to connect to Redis cache: connection refused
+[2025-04-07 08:20:16] WARN  Falling back to in-memory cache
+[2025-04-07 08:21:00] INFO  POST /api/feedback - 201 Created (40ms)
+[2025-04-07 08:21:45] INFO  Backup job started: DatabaseBackup
+[2025-04-07 08:22:30] INFO  Backup job completed: DatabaseBackup, size=512MB
+[2025-04-07 08:23:10] WARN  JWT token expiring soon for user_id=1034
+[2025-04-07 08:23:55] INFO  Token refreshed for user_id=1034
+[2025-04-07 08:24:40] ERROR Unhandled exception in PaymentController: InvalidCardException
+[2025-04-07 08:25:00] INFO  System health check passed. Uptime: 23m 48s
