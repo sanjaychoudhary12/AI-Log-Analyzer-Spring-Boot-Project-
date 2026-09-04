@@ -30,6 +30,7 @@ public class LogService {
 
             logFileRepository.save(log);
 
+
             return log.getId();
 
         } catch (IOException e) {
